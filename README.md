@@ -5,6 +5,11 @@
   <p align="center">English · <a href="README_zh.md">简体中文</a> · <a href="https://hmi.modusignal.cn/#python">Website</a> · <a href="https://hmi.modusignal.cn/guide/">User guide</a> · <a href="https://github.com/txp666/PyQt-UI-Designer/releases/latest">Download</a></p>
 </p>
 
+> [!IMPORTANT]
+> **PyQt UI Designer is no longer maintained.** Version 0.7.0 was the final release. The source code and documentation remain available for existing projects. There will be no further updates or bug fixes.
+>
+> For new projects, see [FluentHMI Studio](https://github.com/txp666/FluentHMI-Studio). If you’re moving an existing project, open a copy of the `.uidp` file and check its widgets and communication settings before switching.
+
 PyQt UI Designer is the Python/PyQt5 visual HMI designer in the [modusignal](https://github.com/txp666/modusignal) tool family. Drag widgets onto a canvas, configure their properties and bind serial, TCP, UDP, MQTT or classic S7comm data, then export **editable Python source** and package a standalone Windows or macOS app with Nuitka. It shares the `.uidp` format with [FluentHMI Studio](https://github.com/txp666/FluentHMI-Studio) and the supported Custom Device features in modusignal.
 
 > **Language**: choose English or Simplified Chinese in Settings → Language.
@@ -338,10 +343,6 @@ PyQt-UI-Designer/
 - [paho-mqtt](https://github.com/eclipse-paho/paho.mqtt.python): MQTT client
 - [truststore](https://github.com/sethmlarson/truststore): verifies HTTPS and MQTT TLS connections with the operating system's certificate store
 - [Nuitka](https://nuitka.net/): compiles and packages Python into a Windows exe / macOS `.app`
-
-## Feedback and contributing
-
-Bug reports and feature requests are welcome as [Issues](https://github.com/txp666/PyQt-UI-Designer/issues). Pull requests are welcome too.
 
 ## Related projects
 
